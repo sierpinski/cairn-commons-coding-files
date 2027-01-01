@@ -1,1 +1,7 @@
 __pycache__/
+
+/radon-numbers/x
+/radon-numbers/z
+/radon-numbers/b[0-9]*
+/radon-numbers/o[0-9]*
+/radon-numbers/out*

@@ -5,6 +5,8 @@ This is an archive of 74 files that Kyle McCormick submitted to [Cairn Commons](
 - [68 binary constant-weight codes](constant-weight-codes/README.md)
 - [6 spherical codes in dimension 22](spherical-codes/README.md)
 
+It also holds the programs and write-ups for [two results on Radon numbers](radon-numbers/README.md), submitted on 31 December 2026 and 1 January 2027. Those are a different kind of work: no automatic checker has passed them, and they were unverified when added here. That folder has its own notes. **Everything below is about the 74 code files only.**
+
 ## What this is not
 
 **This is not a list of records, and it does not claim that any file here is the best known.**

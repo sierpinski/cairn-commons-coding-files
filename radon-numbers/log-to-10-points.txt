@@ -1,0 +1,21 @@
+part 0: in 1 ext 2 badlab 2 classes 2 time 0
+part 1: in 1 ext 0 badlab 0 classes 0 time 0
+n 4 merged classes 2
+part 0: in 2 ext 4 badlab 4 classes 2 time 0
+part 1: in 2 ext 4 badlab 4 classes 3 time 0
+n 5 merged classes 3
+part 0: in 3 ext 30 badlab 30 classes 13 time 0
+part 1: in 3 ext 32 badlab 32 classes 13 time 0
+n 6 merged classes 16
+part 0: in 16 ext 416 badlab 416 classes 114 time 0
+part 1: in 16 ext 492 badlab 492 classes 125 time 0
+n 7 merged classes 135
+part 0: in 135 ext 12634 badlab 12618 classes 3036 time 0
+part 1: in 135 ext 12064 badlab 12041 classes 2971 time 0
+n 8 merged classes 3309
+part 0: in 3309 ext 612658 badlab 396318 classes 98117 time 39
+part 1: in 3309 ext 617836 badlab 399816 classes 98258 time 39
+n 9 merged classes 107692
+part 0: in 107692 ext 34282396 badlab 3476882 classes 939355 time 1334
+part 1: in 107692 ext 34231522 badlab 3490515 classes 939994 time 1341
+n 10 merged classes 1052157
