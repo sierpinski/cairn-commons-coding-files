@@ -7,7 +7,7 @@ This is an archive of 74 files that Kyle McCormick submitted to [Cairn Commons](
 
 ## What this is not
 
-**This is not a list of records, and it does not claim that any file here is the best known.** The word "records" in the repository's name should not be read as such a claim.
+**This is not a list of records, and it does not claim that any file here is the best known.**
 
 - **Record status is decided elsewhere.** The reference tables are kept by other people, and only they can confirm what the best known values are:
   - constant-weight codes: [Andries Brouwer's table](https://aeb.win.tue.nl/codes/Andw.html)
