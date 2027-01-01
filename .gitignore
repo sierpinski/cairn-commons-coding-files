@@ -5,3 +5,6 @@ __pycache__/
 /radon-numbers/b[0-9]*
 /radon-numbers/o[0-9]*
 /radon-numbers/out*
+/approximate-laws/search
+/approximate-laws/indep5
+/approximate-laws/S[0-9]*.txt
