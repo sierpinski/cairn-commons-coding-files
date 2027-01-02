@@ -1,0 +1,3 @@
+formula = lattice count, all degrees, connected graphs by order: {2: 1, 3: 2, 4: 6, 5: 21, 6: 112}
+n=7 ok 853
+random connected graphs on 8-9 vertices ok 60
