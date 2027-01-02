@@ -8,3 +8,5 @@ __pycache__/
 /approximate-laws/search
 /approximate-laws/indep5
 /approximate-laws/S[0-9]*.txt
+/approximate-laws/indep_sl32
+/approximate-laws/L[0-9]*.txt

@@ -7,7 +7,7 @@ This is an archive of 74 files that Kyle McCormick submitted to [Cairn Commons](
 
 It also holds the programs and write-ups for [two results on Radon numbers](radon-numbers/README.md), submitted on 31 December 2026 and 1 January 2027. Those are a different kind of work: no automatic checker has passed them, and they were unverified when added here. That folder has its own notes.
 
-The same goes for [one result on approximate laws of the symmetric group S_5](approximate-laws/README.md), submitted on 1 January 2027, which also has its own folder and notes.
+The same goes for [two results on approximate laws of small groups](approximate-laws/README.md), submitted on 1 and 2 January 2027, which also have their own folder and notes.
 
 **Everything below is about the 74 code files only.**
 
