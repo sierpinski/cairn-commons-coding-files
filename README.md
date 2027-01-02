@@ -9,6 +9,8 @@ It also holds the programs and write-ups for [two results on Radon numbers](rado
 
 The same goes for [two results on approximate laws of small groups](approximate-laws/README.md), submitted on 1 and 2 January 2027, which also have their own folder and notes.
 
+And for [a proof about duals of symmetric edge polytopes](gamma-positivity/README.md), submitted on 2 January 2027: it has its own folder and notes, and was unverified when added here.
+
 **Everything below is about the 74 code files only.**
 
 ## What this is not
