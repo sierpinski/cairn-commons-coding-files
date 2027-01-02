@@ -2,7 +2,7 @@
 
 Two results submitted to Cairn Commons for the problem [Radon-type partitions for unions of convex sets](https://cairn-commons.com/problems/radon-numbers-unions-of-convex-sets), posed by Gil Kalai in the 1970s and studied recently by Noga Alon and Shakhar Smorodinsky.
 
-> **Status on 1 January 2027: both claims are unverified.** Nobody has reviewed them or reproduced them yet. See the claim pages for the current status.
+> **Status on 1 January 2027: Cairn Commons still lists both claims as unverified.** Each has one approving review from another user, who reports reproducing the result with a separately written program. See the claim pages for the current status.
 
 f(2,s,t) is the least number f such that any f points in the plane can be split into A and B so that every union of s convex sets containing A meets every union of t convex sets containing B.
 
