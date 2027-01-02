@@ -34,12 +34,33 @@ The folder `independent-check` holds a second set of programs. They were written
 
 `typecheck.py` tests the main counting step of the proof on small graphs, and not only the final formula.
 
+## Lean proof
+
+`GammaPositivity.lean` proves the main result in Lean 4, using only the core library and no Mathlib:
+
+    lean GammaPositivity.lean
+
+It compiles without `sorry`. The theorem `main` uses only the standard axioms `propext`, `Classical.choice` and `Quot.sound`. This was checked with Lean built from the v4.33.1 source on 2 January 2027, and has not been run by Cairn Commons.
+
+**What `main` says.** For a connected graph on d+1 vertices, let L(t) be the number of integer points x with x_0 = 0 and |x_i − x_j| ≤ t on every edge. Then there are natural numbers γ_j with
+
+Σ L(t) z^t = ( Σ_j γ_j z^j (1+z)^(d−2j) ) / (1−z)^(d+1).
+
+The statement writes multiplication by z and 1+z and division by 1−z as operations on coefficient sequences, so that it needs no library definitions.
+
+**What it does not cover.** These are used in words only:
+
+- L(t) is the Ehrhart function of the polar dual, so the numerator is its h\*-polynomial. This is a standard translation, explained in `proof.md`.
+- The remark on disconnected graphs.
+- The explicit formula with Eulerian polynomials. The Lean proof splits the points into blocks in the same way, but proves γ-positivity directly.
+
 ## Files
 
 - `proof.md`: the statement, the proof, an example, the prior work found and the known limits.
 - `verify.py`, `count.cpp`: the programs attached to the claim.
 - `verify-output.txt`: their output.
 - `independent-check/`: the second set of programs.
+- `GammaPositivity.lean`: the Lean proof.
 
 ## How they were made
 
