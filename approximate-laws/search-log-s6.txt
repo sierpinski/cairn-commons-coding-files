@@ -1,0 +1,54 @@
+[PASS] word vanishes on all pairs
+       got ['pairs', '518400', 'failures', '0']
+       expected ['pairs', '518400', 'failures', '0']   (7s)
+       S6 |G| 720 |Aut| 1440 pairs 518400 budget 5184 orbits 469 [(1, 1), (30, 3), (45, 3), (80, 4), (90, 15), (144, 6), (160, 3), (180, 10), (240, 15), (360, 12), (480, 12), (720, 76), (1440, 309)]
+[PASS] orbits of size 1440
+       got 309
+       expected 309   (9s)
+[PASS] control S_4, 200 failures allowed: counts for lengths 2..9
+       got {2: 0, 3: 0, 4: 4, 5: 0, 6: 12, 7: 0, 8: 60, 9: 0}
+       expected {2: 0, 3: 0, 4: 4, 5: 0, 6: 12, 7: 0, 8: 60, 9: 0}   (9s)
+G=720 budget=5184 must=0 blocks=4 repsPerBlock=64
+L=1 solutions=0 hits=0 0.0s
+L=2 solutions=0 hits=0 0.0s
+L=3 solutions=0 hits=0 0.0s
+L=4 solutions=0 hits=0 0.0s
+L=5 solutions=0 hits=0 0.0s
+L=6 solutions=0 hits=0 0.0s
+L=7 solutions=0 hits=0 0.0s
+L=8 solutions=0 hits=0 0.0s
+L=9 solutions=0 hits=0 0.0s
+L=10 solutions=0 hits=0 0.0s
+L=11 solutions=0 hits=0 0.0s
+L=12 solutions=0 hits=0 0.0s
+L=13 solutions=0 hits=0 0.0s
+L=14 solutions=0 hits=0 0.0s
+L=15 solutions=0 hits=0 0.0s
+L=16 solutions=0 hits=0 0.0s
+L=17 solutions=0 hits=0 0.0s
+L=18 solutions=0 hits=0 0.0s
+L=19 solutions=0 hits=0 0.0s
+L=20 solutions=0 hits=0 0.0s
+L=21 solutions=0 hits=0 0.1s
+L=22 solutions=0 hits=0 0.1s
+L=23 solutions=0 hits=0 0.3s
+L=24 solutions=0 hits=0 0.4s
+L=25 solutions=0 hits=0 0.9s
+L=26 solutions=0 hits=0 1.5s
+L=27 solutions=0 hits=0 3.4s
+L=28 solutions=0 hits=0 5.2s
+L=29 solutions=0 hits=0 12.3s
+L=30 solutions=0 hits=0 16.7s
+L=31 solutions=0 hits=0 39.9s
+L=32 solutions=0 hits=0 55.5s
+L=33 solutions=0 hits=0 149.8s
+L=34 solutions=0 hits=0 209.2s
+L=35 solutions=0 hits=0 550.7s
+L=36 solutions=0 hits=0 809.5s
+L=37 solutions=0 hits=0 1718.2s
+
+[PASS] search: number of solutions for lengths 1..37
+       got {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0, 21: 0, 22: 0, 23: 0, 24: 0, 25: 0, 26: 0, 27: 0, 28: 0, 29: 0, 30: 0, 31: 0, 32: 0, 33: 0, 34: 0, 35: 0, 36: 0, 37: 0}
+       expected {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0, 21: 0, 22: 0, 23: 0, 24: 0, 25: 0, 26: 0, 27: 0, 28: 0, 29: 0, 30: 0, 31: 0, 32: 0, 33: 0, 34: 0, 35: 0, 36: 0, 37: 0}   (3583s)
+peak memory of a child process: 2.6 GB
+ALL PASS (part 1 only)

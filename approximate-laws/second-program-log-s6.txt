@@ -1,0 +1,16 @@
+Output of the second program for the four sets, 2 January 2027, 2 cores, about 42 minutes in total.
+Commands: ./indep6 18 32 4 2027 777 S   for S = 0, 1, 2, 3
+These are the same arguments that run_all.py uses. Group elements in the pair lists are numbered as in indep6.cpp.
+
+elements 720 synthemes 15 totals 6; phi homomorphism 1 bijective 1; image of a transposition moves 6 points
+set 0 pairs: 488,258 467,603 319,126 239,4 670,632 7,393 355,682 564,153 130,148 632,408 560,83 550,423 144,44 125,488 472,98 291,188 155,277 628,621 31,439 214,21 30,595 453,160 544,225 74,45 321,512 714,196 447,428 422,474 548,494 717,510 704,398 130,86
+set 0: words len<=18: 774840977, len 19: 1549681956; coincidences within: 0, between: 0
+elements 720 synthemes 15 totals 6; phi homomorphism 1 bijective 1; image of a transposition moves 6 points
+set 1 pairs: 203,75 420,693 408,381 46,34 706,311 558,224 372,625 53,113 152,503 61,392 426,171 356,44 550,355 267,237 491,305 627,38 269,168 444,366 435,681 180,396 129,579 99,22 354,615 106,246 407,129 676,470 652,645 201,249 308,200 106,429 572,247 434,710
+set 1: words len<=18: 774840977, len 19: 1549681956; coincidences within: 0, between: 0
+elements 720 synthemes 15 totals 6; phi homomorphism 1 bijective 1; image of a transposition moves 6 points
+set 2 pairs: 28,203 3,314 140,577 667,615 459,165 433,240 235,489 460,105 312,685 547,714 299,618 287,716 612,420 113,304 439,666 660,79 497,680 521,580 603,648 94,290 32,512 155,666 634,51 44,313 367,712 474,433 508,418 716,469 568,190 537,374 122,327 412,195
+set 2: words len<=18: 774840977, len 19: 1549681956; coincidences within: 0, between: 0
+elements 720 synthemes 15 totals 6; phi homomorphism 1 bijective 1; image of a transposition moves 6 points
+set 3 pairs: 90,103 447,65 33,363 223,248 522,425 605,459 17,283 48,348 513,248 182,490 630,463 256,241 679,313 493,523 216,278 38,183 440,259 148,208 560,98 116,521 309,336 550,44 537,49 277,690 51,344 156,3 262,1 459,698 531,390 310,67 362,435 461,311
+set 3: words len<=18: 774840977, len 19: 1549681956; coincidences within: 0, between: 0
